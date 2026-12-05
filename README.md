@@ -15,7 +15,7 @@ flutter run
 | Milestone | Status | Tag git |
 |-----------|--------|---------|
 | M01 Inisiasi | Selesai | m01-initiation |
-| M02 Spesifikasi | Dalam proses | - |
+| M02 Spesifikasi | Selesai | m02-spec |
 | M03 Prototipe | Belum mulai | - |
 | M04 Frontend | Belum mulai | - |
 | M05 API | Belum mulai | - |
